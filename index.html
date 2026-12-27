@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Календарь заказов</title>
+<meta name="theme-color" content="#121212"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{color-scheme:dark;--y:#fdbf1a;--g:#4de592;--b:#0a7cff;--p:#7a52ff;--r:#f93b51;--m:#a6a6a6;--c:#282828}
+*{box-sizing:border-box}body{margin:0;background:#121212;color:#fff;font:16px -apple-system,sans-serif;padding:env(safe-area-inset-top) 14px calc(90px + env(safe-area-inset-bottom))}
+h1{font-size:22px;display:flex;gap:10px;align-items:center;margin:14px 0}h1 img{width:40px;border-radius:10px}h2{font-size:17px;margin:18px 0 8px}
+.c{background:var(--c);border-radius:18px;padding:14px;margin:8px 0;border-left:5px solid var(--k,transparent)}small{color:var(--m)}
+button,.btn,input,select,textarea{font:inherit;color:#fff;background:#333;border:0;border-radius:12px;padding:11px;min-height:44px}
+input,select,textarea{width:100%}input[type=checkbox]{width:22px;min-height:22px;vertical-align:middle}label{display:block;margin:10px 0;color:var(--m);font-size:14px}
+.btn{display:inline-block;text-decoration:none}.y{background:var(--y);color:#121212;font-weight:700}.red{color:var(--r)}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.row>*{flex:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats div{border-radius:16px;padding:12px;background:color-mix(in srgb,var(--k) 18%,#121212);color:var(--k);font-size:12px}.stats b{display:block;font-size:17px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}.cal button{padding:4px 0;background:var(--c);min-width:0}.cal .sel{outline:2px solid var(--y)}.cal .off{opacity:.35}.cal i{display:inline-block;width:6px;height:6px;border-radius:3px;margin:0 1px}.dots{height:8px;line-height:6px}
+nav{position:fixed;left:0;right:0;bottom:0;background:#121212;display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}nav button{flex:1;background:none;padding:4px 0;font-size:12px}nav .on{color:var(--y)}nav b{display:block;font-size:20px}
+@media print{nav,button{display:none}body,.c,.stats div{background:#fff!important;color:#000!important}}
+</style></head><body><main id="m"></main><nav id="n"></nav><script src="app.js"></script></body></html>
